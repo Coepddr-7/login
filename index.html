@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Link dos icones-->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+    
+    <!--Secao princpal do site-->
+    <main class="container">
+        <!--form -> Formulario, Usados para telas de login-->
+        <form>
+            <h1>Login DevClub</h1>
+            <!--Areas dos input-->
+            <div class="input-box">
+                <input placeholder="Usuario" type="email">
+                <i class="bx bxs-user"></i>
+            </div>
+            <div class="input-box">
+                <input placeholder="Senha" type="password">
+                <i class="bx bxs-lock-alt"></i>
+            </div>
+
+            <div class="remeber-forgot">
+                <!--Label e o texto que fica com uma caixinha "Lembrar de mim"-->
+                <label>
+                    <input type="checkbox">
+                    Lembrar de mim
+                </label>
+                <a href="#">Esqueci senha</a>
+            </div>
+
+            <!--Botao dentro de uma formulario, botao tem que ter  esse tipo-->
+            <button type="submit" class="login">Login</button>
+
+            <div class="register-link">
+                <p>Nao tem uma conta? <a href="#">Cadastre-se</a></p>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
